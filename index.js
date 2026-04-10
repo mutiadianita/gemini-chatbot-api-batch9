@@ -11,6 +11,7 @@ const __dirname = path.dirname(__filename);
 const app = express();
 const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 
+// Gunakan model Gemini-2.5-Flash-Lite untuk respons yang lebih cepat dan ringan
 const GEMINI_MODEL = 'gemini-2.5-flash-lite';
 
 app.use(cors());
